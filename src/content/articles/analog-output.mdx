@@ -1,0 +1,25 @@
+---
+id: analog-output
+title: "Analog Output"
+aliases: ["AO channel", "analog output module", "control output"]
+category: analog-signals
+concept_type: module
+difficulty: foundation
+tags: [analog, output, module, control]
+summary: "An analog output turns a PLC command value into a voltage or current signal for drives, valves, and instruments."
+relations: ["has_part|dac-in-plc-analog-output", "related_to|analog-input", "uses|resolution", "uses|4-20-ma-scaling"]
+sources: ["IEC 61131-2|Analog output characteristics", "Rockwell analog output manuals|Output range and fault mode examples", "Siemens analog output manuals|Channel diagnostics and substitute values"]
+---
+
+## Core idea
+
+An analog output produces a continuous command signal. Common ranges include 0-10 V and 4-20 mA, depending on the receiving device.
+
+## Failure behavior
+
+Know what the output does when the controller faults, communication is lost, or the module is inhibited. Many plants require a configured hold-last-state or substitute value.
+
+## Field checks
+
+Measure the output at the module terminals and at the receiving device. A correct module value can still be wrong at the load because of wiring, burden, or configuration mismatch.
+

@@ -1,0 +1,25 @@
+---
+id: sampling-rate
+title: "Sampling Rate"
+aliases: ["sample rate", "update rate", "conversion rate"]
+category: analog-signals
+concept_type: parameter
+difficulty: intermediate
+tags: [analog, sampling, update-rate, filtering]
+summary: "Sampling rate describes how often a signal is measured or updated; it interacts with filtering, latency, and control-loop behavior."
+relations: ["used_by|adc-in-plc-analog-input", "used_by|dac-in-plc-analog-output", "related_to|resolution", "related_to|sigma-delta-adc"]
+sources: ["Texas Instruments precision ADC guides|Sampling and settling concepts", "National Instruments measurement guidance|Sampling rate fundamentals", "IEC 61131-2|Analog input response time context"]
+---
+
+## Core idea
+
+Sampling rate is the pace at which a module captures or updates signal data. In PLC systems, the effective update rate may also include channel multiplexing, filtering, and task execution.
+
+## Why it matters
+
+A slow update can make a control loop sluggish or hide a fast transient. A fast update can expose noise that should be filtered.
+
+## Troubleshooting
+
+When a value reacts slowly, inspect module sampling and filter settings before changing PID gains or sequence logic.
+

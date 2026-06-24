@@ -1,0 +1,25 @@
+---
+id: solid-state-output
+title: "Solid-State Output"
+aliases: ["transistor output", "electronic output", "MOSFET output"]
+category: digital-io
+concept_type: module
+difficulty: intermediate
+tags: [digital, transistor, output, leakage-current]
+summary: "A solid-state output switches electronically, giving fast operation and long life while introducing leakage and voltage-drop considerations."
+relations: ["part_of|digital-output-module", "confused_with|relay-output", "uses|output-common", "related_to|sourcing-vs-sinking"]
+sources: ["IEC 61131-2|Solid-state output behavior", "Omron output module manuals|Transistor output examples", "Rockwell output module manuals|Leakage and voltage drop data"]
+---
+
+## Core idea
+
+Solid-state outputs use electronic switches instead of mechanical contacts. They are common for DC loads and high-cycle applications.
+
+## Practical warning
+
+Off-state leakage can keep tiny loads glowing. On-state voltage drop can matter for low-voltage or high-current loads.
+
+## Troubleshooting
+
+Check load current, leakage, suppression devices, and common wiring before assuming the channel has failed.
+

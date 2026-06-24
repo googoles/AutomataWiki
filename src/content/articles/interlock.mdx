@@ -1,0 +1,31 @@
+---
+id: interlock
+title: "Interlock"
+aliases: ["permissive", "start permissive", "blocking condition"]
+category: troubleshooting
+concept_type: pattern
+difficulty: foundation
+tags: [interlock, permissive, safety, sequence]
+summary: "An interlock prevents an action unless required equipment, process, or safety conditions are satisfied."
+relations: ["related_to|alarm-handling", "uses|state-machine", "uses|no-vs-nc", "requires|discrete-signal"]
+sources: ["IEC 60204-1|Electrical equipment of machines control concepts", "NFPA 79|Industrial machinery safety-related control context", "ISA technical guidance|Permissive and interlock terminology"]
+---
+
+## Core idea
+
+An interlock blocks or removes a command when a required condition is not true. It may protect equipment, process quality, or personnel.
+
+## Examples
+
+- Conveyor cannot start unless downstream is ready.
+- Heater cannot energize without airflow.
+- Servo cannot enable while guard doors are open.
+- Pump cannot run below minimum tank level.
+
+## Naming
+
+Use positive permissive names when possible, such as `AirflowHealthy` or `GuardClosed`. Positive names make diagnostic screens easier to read.
+
+## Troubleshooting
+
+Display the blocking interlock, not just a generic "not ready" message. Operators need the missing condition, not the final command result.

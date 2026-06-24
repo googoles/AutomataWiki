@@ -1,0 +1,31 @@
+---
+id: analog-input-voltage-vs-current
+title: "Analog Input: Voltage vs Current"
+aliases: ["voltage input vs current input", "0-10 V vs 4-20 mA", "analog signal type"]
+category: analog-signals
+concept_type: signal
+difficulty: foundation
+tags: [analog, voltage, current, 0-10V, 4-20mA]
+summary: "Voltage inputs are simple but noise-sensitive; current inputs tolerate distance and voltage drop better."
+relations: ["part_of|analog-input", "related_to|4-20-ma-scaling", "uses|adc-in-plc-analog-input", "related_to|sigma-delta-adc"]
+sources: ["IEC 61131-2|Analog input performance requirements", "Endress+Hauser instrumentation basics|Current loop advantages", "National Instruments measurement guidance|Voltage and current signal tradeoffs"]
+---
+
+## Core idea
+
+Industrial analog signals commonly use voltage ranges such as 0-10 V or current ranges such as 4-20 mA. The PLC input module converts either signal into a numeric value.
+
+## Comparison
+
+| Signal | Strength | Weakness |
+| --- | --- | --- |
+| Voltage | Easy to generate and measure | More affected by voltage drop and electrical noise |
+| Current | Robust across long cable runs | Requires loop power and correct burden resistance |
+
+## Selection guidance
+
+Use 4-20 mA for process instrumentation, long cable runs, and noisy areas. Use voltage for short cabinet-level signals, drives, and devices that already provide a voltage reference.
+
+## Field checks
+
+Measure current loops in series and voltage signals in parallel. Confirm the module channel is configured for the same signal type as the transmitter.

@@ -1,0 +1,33 @@
+---
+id: mc-moveabsolute
+title: "MC_MoveAbsolute"
+aliases: ["absolute move", "PLCopen absolute positioning", "MoveAbsolute"]
+category: motion-control
+concept_type: function_block
+difficulty: intermediate
+tags: [motion, PLCopen, MC_MoveAbsolute, positioning]
+summary: "MC_MoveAbsolute commands an axis to a specified position in the established coordinate system."
+relations: ["defined_by|plcopen-motion-overview", "uses|axis", "requires|mc-power", "requires|mc-home", "confused_with|mc-stop", "troubleshooted_by|following-error", "uses|software-limit"]
+sources: ["PLCopen Motion Control Part 1|MC_MoveAbsolute function block semantics", "Beckhoff TwinCAT motion documentation|Absolute positioning examples", "CODESYS SoftMotion documentation|MoveAbsolute behavior and status outputs"]
+---
+
+## Core idea
+
+`MC_MoveAbsolute` moves an axis to a target position. The target is absolute, so it depends on the axis having a valid reference.
+
+## Typical parameters
+
+- Position.
+- Velocity.
+- Acceleration.
+- Deceleration.
+- Jerk, when supported.
+- Buffer mode, when multiple commands can be queued or blended.
+
+## Status outputs
+
+`Busy` means the command is active. `Done` means the target condition was reached. `Error` means the block rejected or aborted the command.
+
+## Troubleshooting
+
+If the move starts but faults, inspect following error, torque limit, mechanical binding, position limits, and competing commands.

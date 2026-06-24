@@ -1,0 +1,25 @@
+---
+id: software-limit
+title: "Software Limit"
+aliases: ["soft limit", "position limit", "travel limit"]
+category: motion-control
+concept_type: parameter
+difficulty: intermediate
+tags: [motion, limit, safety, positioning]
+summary: "A software limit constrains commanded axis travel inside configured minimum and maximum positions."
+relations: ["part_of|axis", "used_by|mc-moveabsolute", "related_to|mc-home", "related_to|mc-stop", "troubleshooted_by|following-error"]
+sources: ["PLCopen Motion Control Part 1|Axis limit context", "Rockwell motion manuals|Software overtravel limits", "Schneider Electric motion documentation|Position limit settings"]
+---
+
+## Core idea
+
+Software limits prevent normal commands from moving beyond configured positions. They help catch bad setpoints before the mechanics reach hard stops.
+
+## Dependency
+
+Software limits only make sense when the axis position reference is valid. Homing or absolute feedback usually establishes that reference.
+
+## Troubleshooting
+
+If an absolute move is rejected before motion begins, inspect software limits, target position, and homed state.
+

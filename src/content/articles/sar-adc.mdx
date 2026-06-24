@@ -1,0 +1,25 @@
+---
+id: sar-adc
+title: "SAR ADC"
+aliases: ["successive approximation ADC", "successive approximation converter", "SAR converter"]
+category: analog-signals
+concept_type: device
+difficulty: advanced
+tags: [analog, ADC, SAR, conversion]
+summary: "A SAR ADC resolves a sample by binary search, often trading some noise rejection for faster conversion than sigma-delta designs."
+relations: ["narrower_than|adc-in-plc-analog-input", "confused_with|sigma-delta-adc", "uses|resolution", "uses|sampling-rate"]
+sources: ["Analog Devices converter tutorials|SAR ADC architecture", "Texas Instruments precision ADC guides|SAR conversion timing", "IEC 61131-2|Analog module response context"]
+---
+
+## Core idea
+
+A SAR ADC samples the input and compares it against successively refined digital estimates. Each comparison resolves another bit of the final count.
+
+## Strengths
+
+SAR converters are useful when the channel needs faster updates and deterministic conversion timing.
+
+## Tradeoff
+
+The design may need more external filtering or careful front-end design for noisy industrial signals.
+

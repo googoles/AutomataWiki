@@ -1,0 +1,31 @@
+---
+id: adc-in-plc-analog-input
+title: "ADC in PLC Analog Input"
+aliases: ["analog-to-digital converter", "PLC ADC", "A/D converter"]
+category: analog-signals
+concept_type: device
+difficulty: intermediate
+tags: [analog, ADC, PLC, resolution, filtering]
+summary: "The ADC converts an analog voltage or current-derived voltage into counts that the PLC can scale."
+relations: ["part_of|analog-input", "related_to|sigma-delta-adc", "related_to|sar-adc", "confused_with|dac-in-plc-analog-output", "uses|resolution", "uses|sampling-rate", "related_to|4-20-ma-scaling"]
+sources: ["IEC 61131-2|Analog input accuracy and conversion requirements", "Texas Instruments data converter basics|ADC resolution and sampling concepts", "Siemens analog module manuals|Raw count and engineering unit examples"]
+---
+
+## Core idea
+
+An analog input module conditions the field signal, protects the channel, filters noise, and feeds an analog-to-digital converter. The controller receives a count or engineering value.
+
+## Terms
+
+- Resolution: how many distinct counts the converter can represent.
+- Accuracy: how close the reading is to the real value.
+- Sampling time: how often the channel is updated.
+- Filtering: how much noise reduction is applied before the value is exposed.
+
+## Practical implication
+
+More resolution does not automatically mean a better measurement. Wiring, shielding, grounding, module accuracy, and transmitter accuracy often dominate the real error budget.
+
+## Troubleshooting
+
+Compare the raw count, scaled value, and a meter reading at the terminals. If the raw count is stable but the scaled value is wrong, inspect the scaling parameters.

@@ -1,0 +1,25 @@
+---
+id: resolution
+title: "Resolution"
+aliases: ["converter resolution", "bit depth", "counts"]
+category: analog-signals
+concept_type: parameter
+difficulty: foundation
+tags: [analog, resolution, counts, accuracy]
+summary: "Resolution is the smallest step a converter can represent; it is related to bit depth but not the same as real measurement accuracy."
+relations: ["used_by|adc-in-plc-analog-input", "used_by|dac-in-plc-analog-output", "related_to|sampling-rate", "related_to|4-20-ma-scaling"]
+sources: ["Texas Instruments data converter basics|Resolution and quantization", "Analog Devices tutorials|ADC accuracy and resolution", "IEC 61131-2|Analog channel performance terms"]
+---
+
+## Core idea
+
+Resolution describes how many distinct numeric steps a converter can represent. A 12-bit converter has 4096 possible codes before sign, range, or vendor-specific formatting is considered.
+
+## Practical warning
+
+More resolution does not guarantee better process data. Noise, calibration, transmitter accuracy, and wiring can dominate the usable result.
+
+## Field use
+
+Use resolution to estimate smallest visible change, then compare that with the real process tolerance.
+

@@ -1,0 +1,25 @@
+---
+id: axis-state
+title: "Axis State"
+aliases: ["motion state", "axis status", "PLCopen state"]
+category: motion-control
+concept_type: parameter
+difficulty: intermediate
+tags: [motion, axis, state, diagnostics]
+summary: "Axis state describes whether a motion axis is disabled, powered, homing, moving, stopping, or faulted."
+relations: ["part_of|axis", "used_by|mc-power", "used_by|mc-home", "used_by|mc-moveabsolute", "related_to|following-error"]
+sources: ["PLCopen Motion Control Part 1|Axis state context", "CODESYS SoftMotion documentation|Axis state and command behavior", "Rockwell motion manuals|Axis state diagnostics"]
+---
+
+## Core idea
+
+Axis state is the motion controller's view of readiness and activity. It is often more useful than watching one command bit.
+
+## Common states
+
+Disabled, standstill, homing, discrete motion, continuous motion, stopping, and error stop are common patterns, though vendor names vary.
+
+## Troubleshooting
+
+If a command is rejected, compare the required state for that command with the current axis state.
+

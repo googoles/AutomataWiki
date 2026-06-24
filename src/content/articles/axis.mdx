@@ -1,0 +1,28 @@
+---
+id: axis
+title: "Axis"
+aliases: ["motion axis", "servo axis", "controlled axis"]
+category: motion-control
+concept_type: device
+difficulty: foundation
+tags: [motion, axis, servo, drive]
+summary: "An axis is the controlled motion object that combines drive, motor, feedback, limits, and controller state."
+relations: ["part_of|plcopen-motion-overview", "has_part|axis-state", "has_part|software-limit", "used_by|mc-power", "used_by|mc-moveabsolute"]
+sources: ["PLCopen Motion Control Part 1|Axis reference model", "Beckhoff TwinCAT motion documentation|Axis configuration", "Rockwell motion manuals|Axis object and state"]
+---
+
+## Core idea
+
+An axis is the controller's representation of a motion system. It may map to one drive and motor, or to a virtual axis used for coordination.
+
+## What it owns
+
+- Position and velocity feedback.
+- Scaling and units.
+- Limits and fault state.
+- Command ownership and buffered motion state.
+
+## Troubleshooting
+
+Inspect axis state before debugging a function block. A command can be correct while the axis is not ready to accept it.
+

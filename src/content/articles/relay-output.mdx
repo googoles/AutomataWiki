@@ -1,0 +1,25 @@
+---
+id: relay-output
+title: "Relay Output"
+aliases: ["dry contact output", "mechanical relay output", "contact output"]
+category: digital-io
+concept_type: module
+difficulty: foundation
+tags: [digital, relay, output, contact]
+summary: "A relay output uses a mechanical contact to switch a load, often providing isolation and flexible voltage compatibility."
+relations: ["part_of|digital-output-module", "confused_with|solid-state-output", "uses|output-common", "related_to|no-vs-nc"]
+sources: ["IEC 60947|Relay contact terminology", "PLC output module manuals|Relay output ratings", "NFPA 79|Industrial machinery control circuit context"]
+---
+
+## Core idea
+
+A relay output closes or opens a physical contact. It can switch AC or DC loads within its rating and often provides useful isolation.
+
+## Tradeoffs
+
+Relay outputs wear mechanically, switch slower than solid-state outputs, and may need suppression for inductive loads.
+
+## Field checks
+
+Listen for relay action only as a clue. Measure the contact and load circuit to confirm the output path.
+

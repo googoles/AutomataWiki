@@ -1,0 +1,32 @@
+---
+id: following-error
+title: "Following Error"
+aliases: ["position error", "servo following error", "tracking error"]
+category: motion-control
+concept_type: fault
+difficulty: intermediate
+tags: [motion, servo, following-error, fault]
+summary: "Following error is the gap between commanded position and actual position; too much error indicates the axis cannot follow the profile."
+relations: ["failure_mode_of|mc-moveabsolute", "part_of|axis", "related_to|mc-power", "troubleshooted_by|interlock"]
+sources: ["PLCopen Motion Control Part 1|Axis error and motion command context", "Yaskawa servo manuals|Position error and following error concepts", "Rockwell motion manuals|Following error fault behavior"]
+---
+
+## Core idea
+
+Following error is the difference between where the controller commands an axis to be and where feedback says the axis actually is.
+
+## Common causes
+
+- Acceleration or velocity too aggressive.
+- Torque limit too low.
+- Mechanical jam, backlash, or slipping coupling.
+- Incorrect scaling or encoder feedback.
+- Drive tuning issue.
+
+## Troubleshooting sequence
+
+First determine whether the error appears during acceleration, constant velocity, deceleration, or holding. That timing narrows the cause.
+
+## Design note
+
+Do not simply raise the following error limit to hide faults. Increase it only after checking mechanics, scaling, tuning, and the commanded motion profile.

@@ -1,0 +1,25 @@
+---
+id: pull-up-pull-down
+title: "Pull-up and Pull-down"
+aliases: ["pull-up resistor", "pull-down resistor", "bias resistor"]
+category: digital-io
+concept_type: wiring
+difficulty: intermediate
+tags: [digital, resistor, input, bias]
+summary: "Pull-up and pull-down resistors bias a signal to a known state when no active device is driving it."
+relations: ["related_to|digital-input-module", "related_to|discrete-signal", "confused_with|sourcing-vs-sinking"]
+sources: ["Electronics measurement texts|Digital input biasing", "Industrial sensor manuals|Open collector output wiring", "IEC 61131-2|Input current and voltage threshold context"]
+---
+
+## Core idea
+
+A pull-up connects a signal weakly to positive supply. A pull-down connects it weakly to common. The resistor prevents a floating input from drifting unpredictably.
+
+## Industrial use
+
+Biasing appears with open-collector outputs, long cables, or special interface circuits. Many PLC input modules already define the needed bias internally.
+
+## Troubleshooting
+
+If an input floats between states, confirm whether the source device actively drives both states or needs external biasing.
+

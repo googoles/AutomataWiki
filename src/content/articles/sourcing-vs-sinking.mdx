@@ -1,0 +1,31 @@
+---
+id: sourcing-vs-sinking
+title: "Sourcing vs Sinking"
+aliases: ["current sourcing", "current sinking", "input common wiring"]
+category: digital-io
+concept_type: wiring
+difficulty: foundation
+tags: [sourcing, sinking, wiring, input, output]
+summary: "Sourcing devices provide current to a load; sinking devices provide the return path to common."
+relations: ["confused_with|pnp-vs-npn", "defined_by|digital-input-module", "defined_by|digital-output-module", "related_to|no-vs-nc"]
+sources: ["IEC 61131-2|Definitions for PLC input and output behavior", "Omron industrial sensor documentation|Sourcing and sinking wiring examples", "AutomationDirect technical notes|DC input module wiring conventions"]
+---
+
+## Core idea
+
+Sourcing and sinking describe current direction, not whether a device is a sensor or a PLC card.
+
+- A sourcing device supplies current from the positive side.
+- A sinking device accepts current and completes the path to common.
+
+## Pairing rule
+
+Inputs and outputs need complementary behavior. A sourcing output is wired to a sinking input. A sinking output is wired to a sourcing input.
+
+## Common confusion
+
+The same physical sensor may be called PNP, sourcing, or high-side switching depending on the document. The same idea appears on PLC output cards, relay interfaces, and safety devices.
+
+## Troubleshooting
+
+If the LED on the sensor changes but the PLC bit does not, verify the current path through the input module common before replacing the sensor.

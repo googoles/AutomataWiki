@@ -1,0 +1,33 @@
+---
+id: state-machine
+title: "State Machine"
+aliases: ["sequence state", "equipment state model", "mode machine"]
+category: plc-fundamentals
+concept_type: pattern
+difficulty: intermediate
+tags: [PLC, state-machine, sequence, troubleshooting]
+summary: "A state machine makes sequence logic explicit by allowing the machine to occupy one defined state at a time."
+relations: ["uses|function-block", "used_by|interlock", "used_by|alarm-handling", "related_to|plc-scan-cycle"]
+sources: ["IEC 61131-3|Structured Text and sequential control practices", "PLCopen coding guidelines|State-oriented programming recommendations", "ISA technical publications|Batch and sequence control concepts"]
+---
+
+## Core idea
+
+A state machine represents equipment behavior as named states with controlled transitions. It is clearer than scattered latches when a sequence has meaningful modes.
+
+## Example states
+
+- Idle.
+- Starting.
+- Running.
+- Stopping.
+- Faulted.
+- Manual.
+
+## Design guidance
+
+Keep transition conditions visible and named. Record the current state, previous state, and transition reason for diagnostics.
+
+## Troubleshooting
+
+When a sequence is stuck, ask which transition is expected next and which permissive is blocking it. That is faster than scanning unrelated rungs.

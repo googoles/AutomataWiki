@@ -1,0 +1,28 @@
+---
+id: plc-scan-cycle
+title: "PLC Scan Cycle"
+aliases: ["controller scan", "cyclic task", "PLC task cycle"]
+category: plc-fundamentals
+concept_type: pattern
+difficulty: foundation
+tags: [PLC, scan-cycle, task, input, output]
+summary: "The PLC scan cycle reads inputs, executes logic, updates outputs, and performs communications or diagnostics."
+relations: ["uses|digital-input-module", "uses|function-block", "uses|state-machine", "related_to|sensor-debounce"]
+sources: ["IEC 61131-3|Programmable controller programming model", "Rockwell Automation Logix manuals|Continuous and periodic task behavior", "Siemens PLC programming guides|Cyclic execution model"]
+---
+
+## Core idea
+
+Most PLC programs run cyclically. The controller captures input states, solves logic using those states, writes outputs, and repeats.
+
+## Why it matters
+
+The scan cycle creates timing effects. A pulse shorter than the input filter or task period may be missed. An output command may not reach the field device until the output update point.
+
+## Task models
+
+Modern controllers may include continuous tasks, periodic tasks, event tasks, and motion tasks. The same concept still applies: data is sampled, logic runs, and outputs are produced at defined times.
+
+## Troubleshooting
+
+When a machine misses a fast event, compare sensor pulse width, module filter, task period, and program execution time.

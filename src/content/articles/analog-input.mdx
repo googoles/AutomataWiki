@@ -1,0 +1,28 @@
+---
+id: analog-input
+title: "Analog Input"
+aliases: ["AI channel", "analog input module", "process input"]
+category: analog-signals
+concept_type: module
+difficulty: foundation
+tags: [analog, input, module, measurement]
+summary: "An analog input converts a continuous field signal into a numeric value the PLC can scale, filter, alarm, and trend."
+relations: ["has_part|adc-in-plc-analog-input", "uses|analog-input-voltage-vs-current", "uses|4-20-ma-scaling", "related_to|analog-output"]
+sources: ["IEC 61131-2|Analog input module requirements", "Siemens analog module manuals|Channel configuration and diagnostics", "National Instruments measurement guidance|Analog acquisition concepts"]
+---
+
+## Core idea
+
+An analog input reads a continuously varying signal such as current, voltage, resistance, or temperature. The module conditions the signal, converts it to counts, and exposes a process value to controller logic.
+
+## What it owns
+
+- Channel range and signal type.
+- Input filtering and conversion timing.
+- Raw count range and diagnostic status.
+- Scaling handoff to engineering units.
+
+## Design note
+
+Choose the module by signal type, required accuracy, update rate, isolation, and diagnostic needs. The PLC program should not hide channel faults by blindly scaling every raw value.
+

@@ -1,0 +1,31 @@
+---
+id: function-block
+title: "Function Block"
+aliases: ["FB", "IEC function block", "stateful logic block"]
+category: plc-fundamentals
+concept_type: pattern
+difficulty: foundation
+tags: [PLC, IEC-61131-3, function-block, reusable-logic]
+summary: "A function block packages logic with internal state so the same control behavior can be reused safely."
+relations: ["defined_by|plc-scan-cycle", "used_by|state-machine", "used_by|alarm-handling", "related_to|plcopen-motion-overview"]
+sources: ["IEC 61131-3|Function block programming model", "PLCopen coding guidelines|Reusable function block patterns", "CODESYS documentation|Function block instance behavior"]
+---
+
+## Core idea
+
+A function block is reusable program logic with memory. Each instance has its own internal state, timers, latches, and calculated values.
+
+## Typical uses
+
+- Motor or valve control.
+- Analog scaling with alarm limits.
+- PID wrapper logic with enable, reset, and integrator windup handling.
+- State-machine step execution.
+
+## Important distinction
+
+A function should return the same output for the same inputs. A function block may remember previous scans, so instance ownership matters.
+
+## Troubleshooting
+
+If two devices behave identically wrong, inspect the shared function block definition. If only one instance behaves wrong, inspect instance parameters and retained state.

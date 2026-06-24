@@ -1,0 +1,34 @@
+---
+id: alarm-handling
+title: "Alarm Handling"
+aliases: ["alarm management", "fault message handling", "operator alarm"]
+category: troubleshooting
+concept_type: pattern
+difficulty: intermediate
+tags: [alarm, HMI, fault, diagnostics]
+summary: "Alarm handling turns abnormal conditions into actionable messages with priority, latching, acknowledgement, and recovery guidance."
+relations: ["related_to|interlock", "uses|state-machine", "troubleshooted_by|4-20-ma-scaling"]
+sources: ["ISA-18.2|Alarm management lifecycle principles", "IEC 62682|Alarm systems for the process industries", "EEMUA 191|Alarm system design guidance"]
+---
+
+## Core idea
+
+An alarm is not just a bit. It should tell an operator what happened, how serious it is, and what action is expected.
+
+## Common fields
+
+- Active condition.
+- Latched state.
+- Acknowledged state.
+- Priority.
+- First-out time.
+- Operator message.
+- Reset requirement.
+
+## Good alarm behavior
+
+An alarm should clear only when the process condition is healthy. A reset should not hide an active unsafe condition.
+
+## Troubleshooting
+
+Separate the fault condition from the HMI message. If the process is healthy but the alarm remains, inspect latch and acknowledgement logic.

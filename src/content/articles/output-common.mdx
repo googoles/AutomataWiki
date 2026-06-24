@@ -1,0 +1,24 @@
+---
+id: output-common
+title: "Output Common"
+aliases: ["output group common", "COM terminal", "common terminal"]
+category: digital-io
+concept_type: wiring
+difficulty: foundation
+tags: [digital, output, common, wiring]
+summary: "An output common is the shared supply or return connection for a group of digital output channels."
+relations: ["part_of|digital-output-module", "related_to|sourcing-vs-sinking", "related_to|relay-output", "related_to|solid-state-output"]
+sources: ["IEC 61131-2|Output grouping context", "Allen-Bradley output module manuals|Common terminal wiring", "AutomationDirect output module notes|Output group common examples"]
+---
+
+## Core idea
+
+Many output modules group channels around a shared common terminal. The common decides how field power reaches each load and what happens when a fuse, supply, or return path fails.
+
+## Troubleshooting
+
+If several outputs fail together, inspect the group common and field supply before replacing the module.
+
+## Design note
+
+Separate commons can help isolate loads, voltages, or machine zones.

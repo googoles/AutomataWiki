@@ -1,0 +1,28 @@
+---
+id: digital-output-module
+title: "Digital Output Module"
+aliases: ["DO module", "discrete output card", "PLC output card"]
+category: digital-io
+concept_type: module
+difficulty: foundation
+tags: [digital, output, module, load]
+summary: "A digital output module switches field loads such as relays, solenoids, indicators, and contactors from PLC logic."
+relations: ["has_part|discrete-signal", "has_part|output-common", "has_part|relay-output", "has_part|solid-state-output", "requires|sourcing-vs-sinking"]
+sources: ["IEC 61131-2|Digital output module electrical requirements", "Rockwell output module manuals|Load and common examples", "Siemens output module manuals|Output grouping and diagnostics"]
+---
+
+## Core idea
+
+A digital output module turns controller commands into switched field power. The module may use transistor, relay, triac, or protected solid-state outputs.
+
+## What it owns
+
+- Maximum load current.
+- Leakage current and voltage drop.
+- Common grouping.
+- Short-circuit or overload diagnostics.
+
+## Troubleshooting
+
+Compare the commanded output bit, module LED, terminal voltage, and load current. A lit LED does not always mean the field load has a complete circuit.
+

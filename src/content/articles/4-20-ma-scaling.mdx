@@ -1,0 +1,30 @@
+---
+id: 4-20-ma-scaling
+title: "4-20 mA Scaling"
+aliases: ["current loop scaling", "live zero scaling", "4 to 20 milliamp scaling"]
+category: analog-signals
+concept_type: procedure
+difficulty: intermediate
+tags: [analog, current-loop, scaling, 4-20mA]
+summary: "4-20 mA scaling maps the live current range to engineering units while preserving fault indication below 4 mA."
+relations: ["example_of|analog-input", "uses|adc-in-plc-analog-input", "uses|analog-input-voltage-vs-current", "troubleshooted_by|alarm-handling"]
+sources: ["NAMUR NE43|Signal levels for transmitter failure indication", "IEC 60381-1|Analog signals for process control systems", "Emerson process instrumentation manuals|4-20 mA loop scaling examples"]
+---
+
+## Core idea
+
+A 4-20 mA transmitter uses 4 mA for the low process value and 20 mA for the high process value. The 4 mA live zero leaves room to detect broken wires or failed transmitters.
+
+## Formula
+
+For a value between `rawLow` and `rawHigh`, scale to engineering units:
+
+`scaled = engLow + (raw - rawLow) * (engHigh - engLow) / (rawHigh - rawLow)`
+
+## Example
+
+A pressure transmitter configured for 0-100 psi maps 4 mA to 0 psi and 20 mA to 100 psi. A measured 12 mA is 50 percent of span, or 50 psi.
+
+## Troubleshooting
+
+Check for underrange and overrange behavior before applying the normal scaling formula. Many plants reserve values below 3.6 mA and above 21 mA for fault handling.

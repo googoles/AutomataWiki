@@ -1,0 +1,31 @@
+---
+id: sensor-debounce
+title: "Sensor Debounce"
+aliases: ["input debounce", "input filtering", "contact debounce"]
+category: troubleshooting
+concept_type: procedure
+difficulty: foundation
+tags: [sensor, debounce, filtering, input-delay]
+summary: "Debounce rejects short input transitions so mechanical bounce or noise does not create false PLC events."
+relations: ["related_to|digital-input-module", "uses|input-filter", "related_to|no-vs-nc", "part_of|plc-scan-cycle"]
+sources: ["IEC 61131-2|Digital input delay behavior", "Rockwell Automation controller manuals|Input filter configuration examples", "Siemens S7 documentation|Hardware input delay examples"]
+---
+
+## Core idea
+
+Debounce requires an input to remain stable for a minimum time before the program treats it as a real state change.
+
+## Where debounce can live
+
+- Sensor electronics.
+- Digital input module filter.
+- PLC program timer or edge logic.
+- HMI or historian event processing.
+
+## Choosing a time
+
+The debounce time must be longer than the unwanted pulse but shorter than the shortest valid machine event. A packaging machine registration sensor may tolerate only a few milliseconds. A pushbutton may tolerate much longer.
+
+## Troubleshooting
+
+Trend the raw input and the debounced bit separately. If only the raw bit flickers, filtering is doing useful work. If both flicker, the debounce time or wiring quality may be insufficient.

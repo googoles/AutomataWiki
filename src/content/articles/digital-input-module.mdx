@@ -1,0 +1,31 @@
+---
+id: digital-input-module
+title: "Digital Input Module"
+aliases: ["DI module", "discrete input card", "PLC input card"]
+category: digital-io
+concept_type: module
+difficulty: foundation
+tags: [PLC, input, discrete, module, common]
+summary: "A digital input module converts field voltage states into PLC memory bits while enforcing electrical limits."
+relations: ["has_part|discrete-signal", "uses|input-filter", "requires|sourcing-vs-sinking", "related_to|pnp-vs-npn", "used_by|plc-scan-cycle"]
+sources: ["IEC 61131-2|PLC input module electrical requirements", "Allen-Bradley ControlLogix digital input manuals|Input common and filtering examples", "Siemens S7 digital input manuals|Input delay and diagnostic behavior"]
+---
+
+## Core idea
+
+A digital input module detects whether field wiring has created a valid ON or OFF voltage at a channel. Internally it may include current limiting, optical isolation, status LEDs, and configurable input filtering.
+
+## What the module owns
+
+- Voltage threshold for ON and OFF recognition.
+- Input delay or filtering time.
+- Channel grouping and common terminals.
+- Diagnostic status such as wire break on supported modules.
+
+## Wiring implication
+
+The module common determines whether the module behaves as sourcing or sinking. That choice must match the field output device.
+
+## Troubleshooting
+
+Compare three indicators: sensor output LED, module channel LED, and controller tag state. Differences between those points reveal whether the issue is field wiring, module configuration, or program logic.

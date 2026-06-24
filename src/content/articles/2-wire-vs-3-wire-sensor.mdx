@@ -1,0 +1,32 @@
+---
+id: 2-wire-vs-3-wire-sensor
+title: "2-wire vs 3-wire Sensor"
+aliases: ["two-wire sensor", "three-wire sensor", "leakage current sensor"]
+category: digital-io
+concept_type: wiring
+difficulty: foundation
+tags: [sensor, 2-wire, 3-wire, leakage-current]
+summary: "A 2-wire sensor is powered through the load path; a 3-wire sensor separates supply, common, and switched output."
+relations: ["related_to|pnp-vs-npn", "related_to|sourcing-vs-sinking", "used_by|digital-input-module"]
+sources: ["IEC 60947-5-2|Proximity switch operating characteristics", "IFM sensor basics|Two-wire and three-wire sensor wiring", "Pepperl+Fuchs proximity sensor guide|Leakage current and voltage drop notes"]
+---
+
+## Core idea
+
+A 3-wire DC sensor has positive supply, 0 V common, and a switched output. A 2-wire sensor has only two conductors and must power its electronics through the same loop that drives the input.
+
+## Key differences
+
+| Topic | 2-wire | 3-wire |
+| --- | --- | --- |
+| Wiring | In series with load | Separate output conductor |
+| OFF state | May leak small current | Usually cleaner OFF state |
+| ON state | Has voltage drop | Output is closer to supply rail |
+
+## Troubleshooting
+
+A 2-wire sensor can make a high-impedance PLC input glow or flicker because of leakage current. Check the input module specification for allowable off-state current.
+
+## Design note
+
+Use 3-wire sensors when signal quality and diagnostics matter. Use 2-wire sensors when retrofit wiring constraints dominate.

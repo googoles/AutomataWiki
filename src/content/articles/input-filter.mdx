@@ -1,0 +1,25 @@
+---
+id: input-filter
+title: "Input Filter"
+aliases: ["input delay", "digital filter", "module filter"]
+category: digital-io
+concept_type: parameter
+difficulty: foundation
+tags: [digital, filter, debounce, input-delay]
+summary: "An input filter requires a signal to remain stable long enough before the module reports the new state."
+relations: ["part_of|digital-input-module", "used_by|sensor-debounce", "related_to|plc-scan-cycle", "related_to|discrete-signal"]
+sources: ["IEC 61131-2|Digital input delay behavior", "Allen-Bradley digital input manuals|Input filter configuration", "Siemens S7 documentation|Input delay parameter examples"]
+---
+
+## Core idea
+
+An input filter rejects pulses shorter than a configured duration. It improves noise immunity but also delays detection of real events.
+
+## Choosing a value
+
+Set the filter longer than expected bounce or electrical noise and shorter than the shortest valid pulse.
+
+## Field check
+
+If a fast sensor is missed, compare the sensor pulse width with input filter time and PLC task period.
+

@@ -1,0 +1,28 @@
+---
+id: no-vs-nc
+title: "NO vs NC"
+aliases: ["normally open", "normally closed", "NO NC contact"]
+category: digital-io
+concept_type: wiring
+difficulty: foundation
+tags: [normally-open, normally-closed, contacts, fail-safe]
+summary: "Normally open and normally closed describe the contact state before actuation, power faults, or process demand."
+relations: ["related_to|sensor-debounce", "used_by|interlock", "troubleshooted_by|alarm-handling", "example_of|discrete-signal"]
+sources: ["IEC 60947 switchgear guidance|Contact terminology for industrial control devices", "NFPA 79|Industrial machinery electrical control concepts", "Siemens sensor training material|NO and NC contact behavior"]
+---
+
+## Core idea
+
+NO means normally open: the circuit is open in the rest state and closes when actuated. NC means normally closed: the circuit is closed in the rest state and opens when actuated.
+
+## Practical selection
+
+Use NO when the process only needs a signal during an event. Use NC when a broken wire should look like a fault, such as an emergency stop loop, guard switch, or low-pressure permissive.
+
+## PLC logic note
+
+The electrical contact state and the ladder instruction name are not the same thing. An NC field contact may be read by an examine-if-closed instruction or inverted in software depending on the tag naming convention.
+
+## Field checks
+
+Measure continuity at the device with power isolated. Then verify the PLC input bit in both rest and actuated states.

@@ -1,0 +1,31 @@
+---
+id: mc-home
+title: "MC_Home"
+aliases: ["home axis", "homing function block", "PLCopen homing"]
+category: motion-control
+concept_type: function_block
+difficulty: intermediate
+tags: [motion, PLCopen, MC_Home, homing]
+summary: "MC_Home establishes a known axis reference so absolute positions have meaning."
+relations: ["defined_by|plcopen-motion-overview", "uses|axis", "requires|mc-power", "used_by|mc-moveabsolute", "related_to|software-limit"]
+sources: ["PLCopen Motion Control Part 1|MC_Home function block semantics", "Schneider Electric motion documentation|Homing mode examples", "Rockwell motion manuals|Homing sequence and home sensor concepts"]
+---
+
+## Core idea
+
+`MC_Home` runs a homing procedure or sets a reference position depending on the axis configuration. It establishes the position zero or another known reference.
+
+## Common homing methods
+
+- Move to a home switch.
+- Move to a limit and back off.
+- Use an encoder marker pulse.
+- Set current position as home.
+
+## Practical warning
+
+An absolute move before homing may be rejected or may move relative to an invalid coordinate system. Know the axis homed state before enabling automatic sequence logic.
+
+## Troubleshooting
+
+If homing fails, check direction, sensor polarity, limit inputs, velocity, acceleration, and whether the drive is already in an error state.

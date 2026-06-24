@@ -1,0 +1,28 @@
+---
+id: discrete-signal
+title: "Discrete Signal"
+aliases: ["digital signal", "on off signal", "binary input"]
+category: digital-io
+concept_type: signal
+difficulty: foundation
+tags: [digital, discrete, signal, binary]
+summary: "A discrete signal has two meaningful states, usually interpreted by the PLC as ON or OFF."
+relations: ["used_by|digital-input-module", "used_by|digital-output-module", "related_to|pnp-vs-npn", "related_to|no-vs-nc"]
+sources: ["IEC 61131-2|Digital input and output definitions", "Rockwell digital module manuals|Discrete channel behavior", "Siemens digital module manuals|Input and output signal states"]
+---
+
+## Core idea
+
+A discrete signal represents a binary condition: present or absent, true or false, energized or de-energized. The electrical details decide how that condition reaches the PLC.
+
+## Examples
+
+- A sensor output.
+- A pushbutton contact.
+- A relay coil command.
+- A solenoid feedback signal.
+
+## Troubleshooting
+
+Do not debug only the software bit. Follow the signal through the field device, terminal, module LED, input image, and program tag.
+

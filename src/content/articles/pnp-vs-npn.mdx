@@ -1,0 +1,32 @@
+---
+id: pnp-vs-npn
+title: "PNP vs NPN"
+aliases: ["PNP sensor", "NPN sensor", "sourcing output vs sinking output"]
+category: digital-io
+concept_type: wiring
+difficulty: foundation
+tags: [sensor, discrete, PNP, NPN, wiring]
+summary: "PNP and NPN describe how a transistor sensor output switches current into or out of a PLC input."
+relations: ["confused_with|sourcing-vs-sinking", "used_by|digital-input-module", "related_to|2-wire-vs-3-wire-sensor", "example_of|discrete-signal"]
+sources: ["IEC 61131-2|Input and output requirements for programmable controllers", "Rockwell Automation sensor wiring guidance|Discrete sensor output terminology", "SICK sensor basics|PNP and NPN switching output examples"]
+---
+
+## Core idea
+
+PNP and NPN sensors are both discrete outputs, but they complete the input circuit in opposite directions.
+
+| Output type | Typical action when ON | Common field description |
+| --- | --- | --- |
+| PNP | Connects the load to positive voltage | Sourcing output |
+| NPN | Connects the load to 0 V common | Sinking output |
+
+## Why engineers care
+
+A PLC digital input module expects a current path. A PNP sensor usually pairs with a sinking input. An NPN sensor usually pairs with a sourcing input. If the sensor and input module are the same current direction, the input may never turn on.
+
+## Field checks
+
+- Confirm whether the PLC input common is wired to 0 V or positive supply.
+- Check the sensor datasheet for PNP, NPN, sourcing, or sinking language.
+- Measure the signal wire relative to 0 V while the sensor is actuated.
+- Watch for mixed conventions on imported machines.

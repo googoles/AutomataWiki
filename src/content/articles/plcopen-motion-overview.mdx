@@ -1,0 +1,28 @@
+---
+id: plcopen-motion-overview
+title: "PLCopen Motion Overview"
+aliases: ["PLCopen Motion", "motion function blocks", "PLCopen Part 1"]
+category: motion-control
+concept_type: standard
+difficulty: foundation
+tags: [motion, PLCopen, servo, axis]
+summary: "PLCopen Motion defines common function blocks for commanding axes across controller and drive platforms."
+relations: ["has_part|axis", "broader_than|mc-power", "broader_than|mc-home", "broader_than|mc-moveabsolute", "broader_than|mc-stop"]
+sources: ["PLCopen Motion Control Part 1|Function block model for motion control", "IEC 61131-3|Function block programming foundation", "Vendor motion manuals|Axis state and function block examples"]
+---
+
+## Core idea
+
+PLCopen Motion provides a common vocabulary for axis commands such as power, home, move, stop, halt, and reset. Vendors implement details differently, but the command pattern is familiar.
+
+## Common pattern
+
+Motion function blocks usually expose `Execute` or `Enable`, command parameters, and status outputs such as `Busy`, `Done`, `Error`, and `ErrorID`.
+
+## Axis state
+
+The axis must be in the right state before a command can succeed. For example, a move generally needs the drive powered, no active fault, and a valid reference position if absolute moves are used.
+
+## Troubleshooting
+
+Do not only watch the command bit. Watch the axis state, function block status pins, drive fault, and safety enable chain together.

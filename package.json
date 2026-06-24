@@ -1,0 +1,31 @@
+{
+  "name": "automation-wiki",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "graph": "node scripts/generate-graph.mjs",
+    "dev": "node scripts/generate-graph.mjs && vite --host 127.0.0.1",
+    "build": "node scripts/generate-graph.mjs && tsc --noEmit && vite build",
+    "test": "node scripts/generate-graph.mjs && vitest run",
+    "typecheck": "node scripts/generate-graph.mjs && tsc --noEmit"
+  },
+  "dependencies": {
+    "@vitejs/plugin-react": "^5.1.1",
+    "vite": "^7.3.0",
+    "typescript": "^5.9.3",
+    "react": "^19.2.3",
+    "react-dom": "^19.2.3",
+    "react-markdown": "^10.1.0",
+    "remark-gfm": "^4.0.1"
+  },
+  "devDependencies": {
+    "@types/node": "^25.0.3",
+    "@types/react": "^19.2.7",
+    "@types/react-dom": "^19.2.3",
+    "vitest": "^4.0.15"
+  },
+  "overrides": {
+    "esbuild": "^0.28.1"
+  }
+}

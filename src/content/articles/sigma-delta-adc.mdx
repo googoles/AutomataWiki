@@ -1,0 +1,30 @@
+---
+id: sigma-delta-adc
+title: "Sigma-Delta ADC"
+aliases: ["delta-sigma ADC", "oversampling ADC", "noise shaping ADC"]
+category: analog-signals
+concept_type: device
+difficulty: advanced
+tags: [analog, ADC, sigma-delta, filtering, noise]
+summary: "Sigma-delta ADCs oversample and digitally filter signals, trading speed for high resolution and noise rejection."
+relations: ["narrower_than|adc-in-plc-analog-input", "uses|resolution", "uses|sampling-rate", "confused_with|sar-adc", "related_to|analog-input-voltage-vs-current"]
+sources: ["Analog Devices converter tutorials|Sigma-delta ADC operating principles", "Texas Instruments precision ADC guides|Oversampling and digital filtering", "IEC 61131-2|Analog module response and accuracy context"]
+---
+
+## Core idea
+
+A sigma-delta ADC samples much faster than the final update rate, shapes quantization noise, and applies digital filtering. Many PLC analog modules use this style for stable process measurements.
+
+## Strengths
+
+- Good resolution for slow-changing signals.
+- Strong rejection of line-frequency noise when configured correctly.
+- Integrated digital filtering inside the converter path.
+
+## Tradeoff
+
+The filter adds latency. A very stable temperature input may benefit from heavy filtering, while a fast tension or pressure control loop may need a faster module setting.
+
+## Field checks
+
+If an analog value reacts slowly, inspect module filter and conversion settings before changing the control loop tuning.

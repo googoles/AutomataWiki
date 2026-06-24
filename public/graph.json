@@ -1,0 +1,2078 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-06-24T15:41:00.317Z",
+  "nodes": [
+    {
+      "id": "2-wire-vs-3-wire-sensor",
+      "slug": "2-wire-vs-3-wire-sensor",
+      "title": "2-wire vs 3-wire Sensor",
+      "aliases": [
+        "two-wire sensor",
+        "three-wire sensor",
+        "leakage current sensor"
+      ],
+      "category": "digital-io",
+      "conceptType": "wiring",
+      "difficulty": "foundation",
+      "tags": [
+        "sensor",
+        "2-wire",
+        "3-wire",
+        "leakage-current"
+      ],
+      "summary": "A 2-wire sensor is powered through the load path; a 3-wire sensor separates supply, common, and switched output.",
+      "sources": [
+        {
+          "title": "IEC 60947-5-2",
+          "detail": "Proximity switch operating characteristics"
+        },
+        {
+          "title": "IFM sensor basics",
+          "detail": "Two-wire and three-wire sensor wiring"
+        },
+        {
+          "title": "Pepperl+Fuchs proximity sensor guide",
+          "detail": "Leakage current and voltage drop notes"
+        }
+      ]
+    },
+    {
+      "id": "4-20-ma-scaling",
+      "slug": "4-20-ma-scaling",
+      "title": "4-20 mA Scaling",
+      "aliases": [
+        "current loop scaling",
+        "live zero scaling",
+        "4 to 20 milliamp scaling"
+      ],
+      "category": "analog-signals",
+      "conceptType": "procedure",
+      "difficulty": "intermediate",
+      "tags": [
+        "analog",
+        "current-loop",
+        "scaling",
+        "4-20mA"
+      ],
+      "summary": "4-20 mA scaling maps the live current range to engineering units while preserving fault indication below 4 mA.",
+      "sources": [
+        {
+          "title": "NAMUR NE43",
+          "detail": "Signal levels for transmitter failure indication"
+        },
+        {
+          "title": "IEC 60381-1",
+          "detail": "Analog signals for process control systems"
+        },
+        {
+          "title": "Emerson process instrumentation manuals",
+          "detail": "4-20 mA loop scaling examples"
+        }
+      ]
+    },
+    {
+      "id": "adc-in-plc-analog-input",
+      "slug": "adc-in-plc-analog-input",
+      "title": "ADC in PLC Analog Input",
+      "aliases": [
+        "analog-to-digital converter",
+        "PLC ADC",
+        "A/D converter"
+      ],
+      "category": "analog-signals",
+      "conceptType": "device",
+      "difficulty": "intermediate",
+      "tags": [
+        "analog",
+        "ADC",
+        "PLC",
+        "resolution",
+        "filtering"
+      ],
+      "summary": "The ADC converts an analog voltage or current-derived voltage into counts that the PLC can scale.",
+      "sources": [
+        {
+          "title": "IEC 61131-2",
+          "detail": "Analog input accuracy and conversion requirements"
+        },
+        {
+          "title": "Texas Instruments data converter basics",
+          "detail": "ADC resolution and sampling concepts"
+        },
+        {
+          "title": "Siemens analog module manuals",
+          "detail": "Raw count and engineering unit examples"
+        }
+      ]
+    },
+    {
+      "id": "alarm-handling",
+      "slug": "alarm-handling",
+      "title": "Alarm Handling",
+      "aliases": [
+        "alarm management",
+        "fault message handling",
+        "operator alarm"
+      ],
+      "category": "troubleshooting",
+      "conceptType": "pattern",
+      "difficulty": "intermediate",
+      "tags": [
+        "alarm",
+        "HMI",
+        "fault",
+        "diagnostics"
+      ],
+      "summary": "Alarm handling turns abnormal conditions into actionable messages with priority, latching, acknowledgement, and recovery guidance.",
+      "sources": [
+        {
+          "title": "ISA-18.2",
+          "detail": "Alarm management lifecycle principles"
+        },
+        {
+          "title": "IEC 62682",
+          "detail": "Alarm systems for the process industries"
+        },
+        {
+          "title": "EEMUA 191",
+          "detail": "Alarm system design guidance"
+        }
+      ]
+    },
+    {
+      "id": "analog-input-voltage-vs-current",
+      "slug": "analog-input-voltage-vs-current",
+      "title": "Analog Input: Voltage vs Current",
+      "aliases": [
+        "voltage input vs current input",
+        "0-10 V vs 4-20 mA",
+        "analog signal type"
+      ],
+      "category": "analog-signals",
+      "conceptType": "signal",
+      "difficulty": "foundation",
+      "tags": [
+        "analog",
+        "voltage",
+        "current",
+        "0-10V",
+        "4-20mA"
+      ],
+      "summary": "Voltage inputs are simple but noise-sensitive; current inputs tolerate distance and voltage drop better.",
+      "sources": [
+        {
+          "title": "IEC 61131-2",
+          "detail": "Analog input performance requirements"
+        },
+        {
+          "title": "Endress+Hauser instrumentation basics",
+          "detail": "Current loop advantages"
+        },
+        {
+          "title": "National Instruments measurement guidance",
+          "detail": "Voltage and current signal tradeoffs"
+        }
+      ]
+    },
+    {
+      "id": "analog-input",
+      "slug": "analog-input",
+      "title": "Analog Input",
+      "aliases": [
+        "AI channel",
+        "analog input module",
+        "process input"
+      ],
+      "category": "analog-signals",
+      "conceptType": "module",
+      "difficulty": "foundation",
+      "tags": [
+        "analog",
+        "input",
+        "module",
+        "measurement"
+      ],
+      "summary": "An analog input converts a continuous field signal into a numeric value the PLC can scale, filter, alarm, and trend.",
+      "sources": [
+        {
+          "title": "IEC 61131-2",
+          "detail": "Analog input module requirements"
+        },
+        {
+          "title": "Siemens analog module manuals",
+          "detail": "Channel configuration and diagnostics"
+        },
+        {
+          "title": "National Instruments measurement guidance",
+          "detail": "Analog acquisition concepts"
+        }
+      ]
+    },
+    {
+      "id": "analog-output",
+      "slug": "analog-output",
+      "title": "Analog Output",
+      "aliases": [
+        "AO channel",
+        "analog output module",
+        "control output"
+      ],
+      "category": "analog-signals",
+      "conceptType": "module",
+      "difficulty": "foundation",
+      "tags": [
+        "analog",
+        "output",
+        "module",
+        "control"
+      ],
+      "summary": "An analog output turns a PLC command value into a voltage or current signal for drives, valves, and instruments.",
+      "sources": [
+        {
+          "title": "IEC 61131-2",
+          "detail": "Analog output characteristics"
+        },
+        {
+          "title": "Rockwell analog output manuals",
+          "detail": "Output range and fault mode examples"
+        },
+        {
+          "title": "Siemens analog output manuals",
+          "detail": "Channel diagnostics and substitute values"
+        }
+      ]
+    },
+    {
+      "id": "axis-state",
+      "slug": "axis-state",
+      "title": "Axis State",
+      "aliases": [
+        "motion state",
+        "axis status",
+        "PLCopen state"
+      ],
+      "category": "motion-control",
+      "conceptType": "parameter",
+      "difficulty": "intermediate",
+      "tags": [
+        "motion",
+        "axis",
+        "state",
+        "diagnostics"
+      ],
+      "summary": "Axis state describes whether a motion axis is disabled, powered, homing, moving, stopping, or faulted.",
+      "sources": [
+        {
+          "title": "PLCopen Motion Control Part 1",
+          "detail": "Axis state context"
+        },
+        {
+          "title": "CODESYS SoftMotion documentation",
+          "detail": "Axis state and command behavior"
+        },
+        {
+          "title": "Rockwell motion manuals",
+          "detail": "Axis state diagnostics"
+        }
+      ]
+    },
+    {
+      "id": "axis",
+      "slug": "axis",
+      "title": "Axis",
+      "aliases": [
+        "motion axis",
+        "servo axis",
+        "controlled axis"
+      ],
+      "category": "motion-control",
+      "conceptType": "device",
+      "difficulty": "foundation",
+      "tags": [
+        "motion",
+        "axis",
+        "servo",
+        "drive"
+      ],
+      "summary": "An axis is the controlled motion object that combines drive, motor, feedback, limits, and controller state.",
+      "sources": [
+        {
+          "title": "PLCopen Motion Control Part 1",
+          "detail": "Axis reference model"
+        },
+        {
+          "title": "Beckhoff TwinCAT motion documentation",
+          "detail": "Axis configuration"
+        },
+        {
+          "title": "Rockwell motion manuals",
+          "detail": "Axis object and state"
+        }
+      ]
+    },
+    {
+      "id": "dac-in-plc-analog-output",
+      "slug": "dac-in-plc-analog-output",
+      "title": "DAC in PLC Analog Output",
+      "aliases": [
+        "digital-to-analog converter",
+        "PLC DAC",
+        "D/A converter"
+      ],
+      "category": "analog-signals",
+      "conceptType": "device",
+      "difficulty": "intermediate",
+      "tags": [
+        "analog",
+        "DAC",
+        "output",
+        "resolution"
+      ],
+      "summary": "The DAC converts a digital command value into the electrical voltage or current generated by an analog output channel.",
+      "sources": [
+        {
+          "title": "Texas Instruments data converter basics",
+          "detail": "DAC transfer function concepts"
+        },
+        {
+          "title": "IEC 61131-2",
+          "detail": "Analog output conversion requirements"
+        },
+        {
+          "title": "Vendor analog output manuals",
+          "detail": "Raw output count examples"
+        }
+      ]
+    },
+    {
+      "id": "digital-input-module",
+      "slug": "digital-input-module",
+      "title": "Digital Input Module",
+      "aliases": [
+        "DI module",
+        "discrete input card",
+        "PLC input card"
+      ],
+      "category": "digital-io",
+      "conceptType": "module",
+      "difficulty": "foundation",
+      "tags": [
+        "PLC",
+        "input",
+        "discrete",
+        "module",
+        "common"
+      ],
+      "summary": "A digital input module converts field voltage states into PLC memory bits while enforcing electrical limits.",
+      "sources": [
+        {
+          "title": "IEC 61131-2",
+          "detail": "PLC input module electrical requirements"
+        },
+        {
+          "title": "Allen-Bradley ControlLogix digital input manuals",
+          "detail": "Input common and filtering examples"
+        },
+        {
+          "title": "Siemens S7 digital input manuals",
+          "detail": "Input delay and diagnostic behavior"
+        }
+      ]
+    },
+    {
+      "id": "digital-output-module",
+      "slug": "digital-output-module",
+      "title": "Digital Output Module",
+      "aliases": [
+        "DO module",
+        "discrete output card",
+        "PLC output card"
+      ],
+      "category": "digital-io",
+      "conceptType": "module",
+      "difficulty": "foundation",
+      "tags": [
+        "digital",
+        "output",
+        "module",
+        "load"
+      ],
+      "summary": "A digital output module switches field loads such as relays, solenoids, indicators, and contactors from PLC logic.",
+      "sources": [
+        {
+          "title": "IEC 61131-2",
+          "detail": "Digital output module electrical requirements"
+        },
+        {
+          "title": "Rockwell output module manuals",
+          "detail": "Load and common examples"
+        },
+        {
+          "title": "Siemens output module manuals",
+          "detail": "Output grouping and diagnostics"
+        }
+      ]
+    },
+    {
+      "id": "discrete-signal",
+      "slug": "discrete-signal",
+      "title": "Discrete Signal",
+      "aliases": [
+        "digital signal",
+        "on off signal",
+        "binary input"
+      ],
+      "category": "digital-io",
+      "conceptType": "signal",
+      "difficulty": "foundation",
+      "tags": [
+        "digital",
+        "discrete",
+        "signal",
+        "binary"
+      ],
+      "summary": "A discrete signal has two meaningful states, usually interpreted by the PLC as ON or OFF.",
+      "sources": [
+        {
+          "title": "IEC 61131-2",
+          "detail": "Digital input and output definitions"
+        },
+        {
+          "title": "Rockwell digital module manuals",
+          "detail": "Discrete channel behavior"
+        },
+        {
+          "title": "Siemens digital module manuals",
+          "detail": "Input and output signal states"
+        }
+      ]
+    },
+    {
+      "id": "following-error",
+      "slug": "following-error",
+      "title": "Following Error",
+      "aliases": [
+        "position error",
+        "servo following error",
+        "tracking error"
+      ],
+      "category": "motion-control",
+      "conceptType": "fault",
+      "difficulty": "intermediate",
+      "tags": [
+        "motion",
+        "servo",
+        "following-error",
+        "fault"
+      ],
+      "summary": "Following error is the gap between commanded position and actual position; too much error indicates the axis cannot follow the profile.",
+      "sources": [
+        {
+          "title": "PLCopen Motion Control Part 1",
+          "detail": "Axis error and motion command context"
+        },
+        {
+          "title": "Yaskawa servo manuals",
+          "detail": "Position error and following error concepts"
+        },
+        {
+          "title": "Rockwell motion manuals",
+          "detail": "Following error fault behavior"
+        }
+      ]
+    },
+    {
+      "id": "function-block",
+      "slug": "function-block",
+      "title": "Function Block",
+      "aliases": [
+        "FB",
+        "IEC function block",
+        "stateful logic block"
+      ],
+      "category": "plc-fundamentals",
+      "conceptType": "pattern",
+      "difficulty": "foundation",
+      "tags": [
+        "PLC",
+        "IEC-61131-3",
+        "function-block",
+        "reusable-logic"
+      ],
+      "summary": "A function block packages logic with internal state so the same control behavior can be reused safely.",
+      "sources": [
+        {
+          "title": "IEC 61131-3",
+          "detail": "Function block programming model"
+        },
+        {
+          "title": "PLCopen coding guidelines",
+          "detail": "Reusable function block patterns"
+        },
+        {
+          "title": "CODESYS documentation",
+          "detail": "Function block instance behavior"
+        }
+      ]
+    },
+    {
+      "id": "input-filter",
+      "slug": "input-filter",
+      "title": "Input Filter",
+      "aliases": [
+        "input delay",
+        "digital filter",
+        "module filter"
+      ],
+      "category": "digital-io",
+      "conceptType": "parameter",
+      "difficulty": "foundation",
+      "tags": [
+        "digital",
+        "filter",
+        "debounce",
+        "input-delay"
+      ],
+      "summary": "An input filter requires a signal to remain stable long enough before the module reports the new state.",
+      "sources": [
+        {
+          "title": "IEC 61131-2",
+          "detail": "Digital input delay behavior"
+        },
+        {
+          "title": "Allen-Bradley digital input manuals",
+          "detail": "Input filter configuration"
+        },
+        {
+          "title": "Siemens S7 documentation",
+          "detail": "Input delay parameter examples"
+        }
+      ]
+    },
+    {
+      "id": "interlock",
+      "slug": "interlock",
+      "title": "Interlock",
+      "aliases": [
+        "permissive",
+        "start permissive",
+        "blocking condition"
+      ],
+      "category": "troubleshooting",
+      "conceptType": "pattern",
+      "difficulty": "foundation",
+      "tags": [
+        "interlock",
+        "permissive",
+        "safety",
+        "sequence"
+      ],
+      "summary": "An interlock prevents an action unless required equipment, process, or safety conditions are satisfied.",
+      "sources": [
+        {
+          "title": "IEC 60204-1",
+          "detail": "Electrical equipment of machines control concepts"
+        },
+        {
+          "title": "NFPA 79",
+          "detail": "Industrial machinery safety-related control context"
+        },
+        {
+          "title": "ISA technical guidance",
+          "detail": "Permissive and interlock terminology"
+        }
+      ]
+    },
+    {
+      "id": "mc-home",
+      "slug": "mc-home",
+      "title": "MC_Home",
+      "aliases": [
+        "home axis",
+        "homing function block",
+        "PLCopen homing"
+      ],
+      "category": "motion-control",
+      "conceptType": "function_block",
+      "difficulty": "intermediate",
+      "tags": [
+        "motion",
+        "PLCopen",
+        "MC_Home",
+        "homing"
+      ],
+      "summary": "MC_Home establishes a known axis reference so absolute positions have meaning.",
+      "sources": [
+        {
+          "title": "PLCopen Motion Control Part 1",
+          "detail": "MC_Home function block semantics"
+        },
+        {
+          "title": "Schneider Electric motion documentation",
+          "detail": "Homing mode examples"
+        },
+        {
+          "title": "Rockwell motion manuals",
+          "detail": "Homing sequence and home sensor concepts"
+        }
+      ]
+    },
+    {
+      "id": "mc-moveabsolute",
+      "slug": "mc-moveabsolute",
+      "title": "MC_MoveAbsolute",
+      "aliases": [
+        "absolute move",
+        "PLCopen absolute positioning",
+        "MoveAbsolute"
+      ],
+      "category": "motion-control",
+      "conceptType": "function_block",
+      "difficulty": "intermediate",
+      "tags": [
+        "motion",
+        "PLCopen",
+        "MC_MoveAbsolute",
+        "positioning"
+      ],
+      "summary": "MC_MoveAbsolute commands an axis to a specified position in the established coordinate system.",
+      "sources": [
+        {
+          "title": "PLCopen Motion Control Part 1",
+          "detail": "MC_MoveAbsolute function block semantics"
+        },
+        {
+          "title": "Beckhoff TwinCAT motion documentation",
+          "detail": "Absolute positioning examples"
+        },
+        {
+          "title": "CODESYS SoftMotion documentation",
+          "detail": "MoveAbsolute behavior and status outputs"
+        }
+      ]
+    },
+    {
+      "id": "mc-power",
+      "slug": "mc-power",
+      "title": "MC_Power",
+      "aliases": [
+        "axis power",
+        "servo enable",
+        "PLCopen power"
+      ],
+      "category": "motion-control",
+      "conceptType": "function_block",
+      "difficulty": "foundation",
+      "tags": [
+        "motion",
+        "PLCopen",
+        "MC_Power",
+        "servo-enable"
+      ],
+      "summary": "MC_Power enables or disables an axis and reports whether the drive is ready to accept motion commands.",
+      "sources": [
+        {
+          "title": "PLCopen Motion Control Part 1",
+          "detail": "MC_Power function block semantics"
+        },
+        {
+          "title": "Beckhoff TwinCAT motion documentation",
+          "detail": "Axis enable behavior"
+        },
+        {
+          "title": "CODESYS SoftMotion documentation",
+          "detail": "MC_Power status outputs"
+        }
+      ]
+    },
+    {
+      "id": "mc-stop",
+      "slug": "mc-stop",
+      "title": "MC_Stop",
+      "aliases": [
+        "PLCopen stop",
+        "controlled stop",
+        "motion stop"
+      ],
+      "category": "motion-control",
+      "conceptType": "function_block",
+      "difficulty": "intermediate",
+      "tags": [
+        "motion",
+        "PLCopen",
+        "MC_Stop",
+        "stop"
+      ],
+      "summary": "MC_Stop decelerates an axis to standstill and usually keeps the axis in a stopping state until the command is released.",
+      "sources": [
+        {
+          "title": "PLCopen Motion Control Part 1",
+          "detail": "MC_Stop function block semantics"
+        },
+        {
+          "title": "Beckhoff TwinCAT motion documentation",
+          "detail": "Stop behavior"
+        },
+        {
+          "title": "CODESYS SoftMotion documentation",
+          "detail": "MC_Stop status outputs"
+        }
+      ]
+    },
+    {
+      "id": "no-vs-nc",
+      "slug": "no-vs-nc",
+      "title": "NO vs NC",
+      "aliases": [
+        "normally open",
+        "normally closed",
+        "NO NC contact"
+      ],
+      "category": "digital-io",
+      "conceptType": "wiring",
+      "difficulty": "foundation",
+      "tags": [
+        "normally-open",
+        "normally-closed",
+        "contacts",
+        "fail-safe"
+      ],
+      "summary": "Normally open and normally closed describe the contact state before actuation, power faults, or process demand.",
+      "sources": [
+        {
+          "title": "IEC 60947 switchgear guidance",
+          "detail": "Contact terminology for industrial control devices"
+        },
+        {
+          "title": "NFPA 79",
+          "detail": "Industrial machinery electrical control concepts"
+        },
+        {
+          "title": "Siemens sensor training material",
+          "detail": "NO and NC contact behavior"
+        }
+      ]
+    },
+    {
+      "id": "output-common",
+      "slug": "output-common",
+      "title": "Output Common",
+      "aliases": [
+        "output group common",
+        "COM terminal",
+        "common terminal"
+      ],
+      "category": "digital-io",
+      "conceptType": "wiring",
+      "difficulty": "foundation",
+      "tags": [
+        "digital",
+        "output",
+        "common",
+        "wiring"
+      ],
+      "summary": "An output common is the shared supply or return connection for a group of digital output channels.",
+      "sources": [
+        {
+          "title": "IEC 61131-2",
+          "detail": "Output grouping context"
+        },
+        {
+          "title": "Allen-Bradley output module manuals",
+          "detail": "Common terminal wiring"
+        },
+        {
+          "title": "AutomationDirect output module notes",
+          "detail": "Output group common examples"
+        }
+      ]
+    },
+    {
+      "id": "plc-scan-cycle",
+      "slug": "plc-scan-cycle",
+      "title": "PLC Scan Cycle",
+      "aliases": [
+        "controller scan",
+        "cyclic task",
+        "PLC task cycle"
+      ],
+      "category": "plc-fundamentals",
+      "conceptType": "pattern",
+      "difficulty": "foundation",
+      "tags": [
+        "PLC",
+        "scan-cycle",
+        "task",
+        "input",
+        "output"
+      ],
+      "summary": "The PLC scan cycle reads inputs, executes logic, updates outputs, and performs communications or diagnostics.",
+      "sources": [
+        {
+          "title": "IEC 61131-3",
+          "detail": "Programmable controller programming model"
+        },
+        {
+          "title": "Rockwell Automation Logix manuals",
+          "detail": "Continuous and periodic task behavior"
+        },
+        {
+          "title": "Siemens PLC programming guides",
+          "detail": "Cyclic execution model"
+        }
+      ]
+    },
+    {
+      "id": "plcopen-motion-overview",
+      "slug": "plcopen-motion-overview",
+      "title": "PLCopen Motion Overview",
+      "aliases": [
+        "PLCopen Motion",
+        "motion function blocks",
+        "PLCopen Part 1"
+      ],
+      "category": "motion-control",
+      "conceptType": "standard",
+      "difficulty": "foundation",
+      "tags": [
+        "motion",
+        "PLCopen",
+        "servo",
+        "axis"
+      ],
+      "summary": "PLCopen Motion defines common function blocks for commanding axes across controller and drive platforms.",
+      "sources": [
+        {
+          "title": "PLCopen Motion Control Part 1",
+          "detail": "Function block model for motion control"
+        },
+        {
+          "title": "IEC 61131-3",
+          "detail": "Function block programming foundation"
+        },
+        {
+          "title": "Vendor motion manuals",
+          "detail": "Axis state and function block examples"
+        }
+      ]
+    },
+    {
+      "id": "pnp-vs-npn",
+      "slug": "pnp-vs-npn",
+      "title": "PNP vs NPN",
+      "aliases": [
+        "PNP sensor",
+        "NPN sensor",
+        "sourcing output vs sinking output"
+      ],
+      "category": "digital-io",
+      "conceptType": "wiring",
+      "difficulty": "foundation",
+      "tags": [
+        "sensor",
+        "discrete",
+        "PNP",
+        "NPN",
+        "wiring"
+      ],
+      "summary": "PNP and NPN describe how a transistor sensor output switches current into or out of a PLC input.",
+      "sources": [
+        {
+          "title": "IEC 61131-2",
+          "detail": "Input and output requirements for programmable controllers"
+        },
+        {
+          "title": "Rockwell Automation sensor wiring guidance",
+          "detail": "Discrete sensor output terminology"
+        },
+        {
+          "title": "SICK sensor basics",
+          "detail": "PNP and NPN switching output examples"
+        }
+      ]
+    },
+    {
+      "id": "pull-up-pull-down",
+      "slug": "pull-up-pull-down",
+      "title": "Pull-up and Pull-down",
+      "aliases": [
+        "pull-up resistor",
+        "pull-down resistor",
+        "bias resistor"
+      ],
+      "category": "digital-io",
+      "conceptType": "wiring",
+      "difficulty": "intermediate",
+      "tags": [
+        "digital",
+        "resistor",
+        "input",
+        "bias"
+      ],
+      "summary": "Pull-up and pull-down resistors bias a signal to a known state when no active device is driving it.",
+      "sources": [
+        {
+          "title": "Electronics measurement texts",
+          "detail": "Digital input biasing"
+        },
+        {
+          "title": "Industrial sensor manuals",
+          "detail": "Open collector output wiring"
+        },
+        {
+          "title": "IEC 61131-2",
+          "detail": "Input current and voltage threshold context"
+        }
+      ]
+    },
+    {
+      "id": "relay-output",
+      "slug": "relay-output",
+      "title": "Relay Output",
+      "aliases": [
+        "dry contact output",
+        "mechanical relay output",
+        "contact output"
+      ],
+      "category": "digital-io",
+      "conceptType": "module",
+      "difficulty": "foundation",
+      "tags": [
+        "digital",
+        "relay",
+        "output",
+        "contact"
+      ],
+      "summary": "A relay output uses a mechanical contact to switch a load, often providing isolation and flexible voltage compatibility.",
+      "sources": [
+        {
+          "title": "IEC 60947",
+          "detail": "Relay contact terminology"
+        },
+        {
+          "title": "PLC output module manuals",
+          "detail": "Relay output ratings"
+        },
+        {
+          "title": "NFPA 79",
+          "detail": "Industrial machinery control circuit context"
+        }
+      ]
+    },
+    {
+      "id": "resolution",
+      "slug": "resolution",
+      "title": "Resolution",
+      "aliases": [
+        "converter resolution",
+        "bit depth",
+        "counts"
+      ],
+      "category": "analog-signals",
+      "conceptType": "parameter",
+      "difficulty": "foundation",
+      "tags": [
+        "analog",
+        "resolution",
+        "counts",
+        "accuracy"
+      ],
+      "summary": "Resolution is the smallest step a converter can represent; it is related to bit depth but not the same as real measurement accuracy.",
+      "sources": [
+        {
+          "title": "Texas Instruments data converter basics",
+          "detail": "Resolution and quantization"
+        },
+        {
+          "title": "Analog Devices tutorials",
+          "detail": "ADC accuracy and resolution"
+        },
+        {
+          "title": "IEC 61131-2",
+          "detail": "Analog channel performance terms"
+        }
+      ]
+    },
+    {
+      "id": "sampling-rate",
+      "slug": "sampling-rate",
+      "title": "Sampling Rate",
+      "aliases": [
+        "sample rate",
+        "update rate",
+        "conversion rate"
+      ],
+      "category": "analog-signals",
+      "conceptType": "parameter",
+      "difficulty": "intermediate",
+      "tags": [
+        "analog",
+        "sampling",
+        "update-rate",
+        "filtering"
+      ],
+      "summary": "Sampling rate describes how often a signal is measured or updated; it interacts with filtering, latency, and control-loop behavior.",
+      "sources": [
+        {
+          "title": "Texas Instruments precision ADC guides",
+          "detail": "Sampling and settling concepts"
+        },
+        {
+          "title": "National Instruments measurement guidance",
+          "detail": "Sampling rate fundamentals"
+        },
+        {
+          "title": "IEC 61131-2",
+          "detail": "Analog input response time context"
+        }
+      ]
+    },
+    {
+      "id": "sar-adc",
+      "slug": "sar-adc",
+      "title": "SAR ADC",
+      "aliases": [
+        "successive approximation ADC",
+        "successive approximation converter",
+        "SAR converter"
+      ],
+      "category": "analog-signals",
+      "conceptType": "device",
+      "difficulty": "advanced",
+      "tags": [
+        "analog",
+        "ADC",
+        "SAR",
+        "conversion"
+      ],
+      "summary": "A SAR ADC resolves a sample by binary search, often trading some noise rejection for faster conversion than sigma-delta designs.",
+      "sources": [
+        {
+          "title": "Analog Devices converter tutorials",
+          "detail": "SAR ADC architecture"
+        },
+        {
+          "title": "Texas Instruments precision ADC guides",
+          "detail": "SAR conversion timing"
+        },
+        {
+          "title": "IEC 61131-2",
+          "detail": "Analog module response context"
+        }
+      ]
+    },
+    {
+      "id": "sensor-debounce",
+      "slug": "sensor-debounce",
+      "title": "Sensor Debounce",
+      "aliases": [
+        "input debounce",
+        "input filtering",
+        "contact debounce"
+      ],
+      "category": "troubleshooting",
+      "conceptType": "procedure",
+      "difficulty": "foundation",
+      "tags": [
+        "sensor",
+        "debounce",
+        "filtering",
+        "input-delay"
+      ],
+      "summary": "Debounce rejects short input transitions so mechanical bounce or noise does not create false PLC events.",
+      "sources": [
+        {
+          "title": "IEC 61131-2",
+          "detail": "Digital input delay behavior"
+        },
+        {
+          "title": "Rockwell Automation controller manuals",
+          "detail": "Input filter configuration examples"
+        },
+        {
+          "title": "Siemens S7 documentation",
+          "detail": "Hardware input delay examples"
+        }
+      ]
+    },
+    {
+      "id": "sigma-delta-adc",
+      "slug": "sigma-delta-adc",
+      "title": "Sigma-Delta ADC",
+      "aliases": [
+        "delta-sigma ADC",
+        "oversampling ADC",
+        "noise shaping ADC"
+      ],
+      "category": "analog-signals",
+      "conceptType": "device",
+      "difficulty": "advanced",
+      "tags": [
+        "analog",
+        "ADC",
+        "sigma-delta",
+        "filtering",
+        "noise"
+      ],
+      "summary": "Sigma-delta ADCs oversample and digitally filter signals, trading speed for high resolution and noise rejection.",
+      "sources": [
+        {
+          "title": "Analog Devices converter tutorials",
+          "detail": "Sigma-delta ADC operating principles"
+        },
+        {
+          "title": "Texas Instruments precision ADC guides",
+          "detail": "Oversampling and digital filtering"
+        },
+        {
+          "title": "IEC 61131-2",
+          "detail": "Analog module response and accuracy context"
+        }
+      ]
+    },
+    {
+      "id": "software-limit",
+      "slug": "software-limit",
+      "title": "Software Limit",
+      "aliases": [
+        "soft limit",
+        "position limit",
+        "travel limit"
+      ],
+      "category": "motion-control",
+      "conceptType": "parameter",
+      "difficulty": "intermediate",
+      "tags": [
+        "motion",
+        "limit",
+        "safety",
+        "positioning"
+      ],
+      "summary": "A software limit constrains commanded axis travel inside configured minimum and maximum positions.",
+      "sources": [
+        {
+          "title": "PLCopen Motion Control Part 1",
+          "detail": "Axis limit context"
+        },
+        {
+          "title": "Rockwell motion manuals",
+          "detail": "Software overtravel limits"
+        },
+        {
+          "title": "Schneider Electric motion documentation",
+          "detail": "Position limit settings"
+        }
+      ]
+    },
+    {
+      "id": "solid-state-output",
+      "slug": "solid-state-output",
+      "title": "Solid-State Output",
+      "aliases": [
+        "transistor output",
+        "electronic output",
+        "MOSFET output"
+      ],
+      "category": "digital-io",
+      "conceptType": "module",
+      "difficulty": "intermediate",
+      "tags": [
+        "digital",
+        "transistor",
+        "output",
+        "leakage-current"
+      ],
+      "summary": "A solid-state output switches electronically, giving fast operation and long life while introducing leakage and voltage-drop considerations.",
+      "sources": [
+        {
+          "title": "IEC 61131-2",
+          "detail": "Solid-state output behavior"
+        },
+        {
+          "title": "Omron output module manuals",
+          "detail": "Transistor output examples"
+        },
+        {
+          "title": "Rockwell output module manuals",
+          "detail": "Leakage and voltage drop data"
+        }
+      ]
+    },
+    {
+      "id": "sourcing-vs-sinking",
+      "slug": "sourcing-vs-sinking",
+      "title": "Sourcing vs Sinking",
+      "aliases": [
+        "current sourcing",
+        "current sinking",
+        "input common wiring"
+      ],
+      "category": "digital-io",
+      "conceptType": "wiring",
+      "difficulty": "foundation",
+      "tags": [
+        "sourcing",
+        "sinking",
+        "wiring",
+        "input",
+        "output"
+      ],
+      "summary": "Sourcing devices provide current to a load; sinking devices provide the return path to common.",
+      "sources": [
+        {
+          "title": "IEC 61131-2",
+          "detail": "Definitions for PLC input and output behavior"
+        },
+        {
+          "title": "Omron industrial sensor documentation",
+          "detail": "Sourcing and sinking wiring examples"
+        },
+        {
+          "title": "AutomationDirect technical notes",
+          "detail": "DC input module wiring conventions"
+        }
+      ]
+    },
+    {
+      "id": "state-machine",
+      "slug": "state-machine",
+      "title": "State Machine",
+      "aliases": [
+        "sequence state",
+        "equipment state model",
+        "mode machine"
+      ],
+      "category": "plc-fundamentals",
+      "conceptType": "pattern",
+      "difficulty": "intermediate",
+      "tags": [
+        "PLC",
+        "state-machine",
+        "sequence",
+        "troubleshooting"
+      ],
+      "summary": "A state machine makes sequence logic explicit by allowing the machine to occupy one defined state at a time.",
+      "sources": [
+        {
+          "title": "IEC 61131-3",
+          "detail": "Structured Text and sequential control practices"
+        },
+        {
+          "title": "PLCopen coding guidelines",
+          "detail": "State-oriented programming recommendations"
+        },
+        {
+          "title": "ISA technical publications",
+          "detail": "Batch and sequence control concepts"
+        }
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "source": "2-wire-vs-3-wire-sensor",
+      "target": "pnp-vs-npn",
+      "type": "related_to"
+    },
+    {
+      "source": "2-wire-vs-3-wire-sensor",
+      "target": "sourcing-vs-sinking",
+      "type": "related_to"
+    },
+    {
+      "source": "2-wire-vs-3-wire-sensor",
+      "target": "digital-input-module",
+      "type": "used_by"
+    },
+    {
+      "source": "4-20-ma-scaling",
+      "target": "analog-input",
+      "type": "example_of"
+    },
+    {
+      "source": "4-20-ma-scaling",
+      "target": "adc-in-plc-analog-input",
+      "type": "uses"
+    },
+    {
+      "source": "4-20-ma-scaling",
+      "target": "analog-input-voltage-vs-current",
+      "type": "uses"
+    },
+    {
+      "source": "4-20-ma-scaling",
+      "target": "alarm-handling",
+      "type": "troubleshooted_by"
+    },
+    {
+      "source": "adc-in-plc-analog-input",
+      "target": "analog-input",
+      "type": "part_of"
+    },
+    {
+      "source": "adc-in-plc-analog-input",
+      "target": "sigma-delta-adc",
+      "type": "related_to"
+    },
+    {
+      "source": "adc-in-plc-analog-input",
+      "target": "sar-adc",
+      "type": "related_to"
+    },
+    {
+      "source": "adc-in-plc-analog-input",
+      "target": "dac-in-plc-analog-output",
+      "type": "confused_with"
+    },
+    {
+      "source": "adc-in-plc-analog-input",
+      "target": "resolution",
+      "type": "uses"
+    },
+    {
+      "source": "adc-in-plc-analog-input",
+      "target": "sampling-rate",
+      "type": "uses"
+    },
+    {
+      "source": "adc-in-plc-analog-input",
+      "target": "4-20-ma-scaling",
+      "type": "related_to"
+    },
+    {
+      "source": "alarm-handling",
+      "target": "interlock",
+      "type": "related_to"
+    },
+    {
+      "source": "alarm-handling",
+      "target": "state-machine",
+      "type": "uses"
+    },
+    {
+      "source": "alarm-handling",
+      "target": "4-20-ma-scaling",
+      "type": "troubleshooted_by"
+    },
+    {
+      "source": "analog-input-voltage-vs-current",
+      "target": "analog-input",
+      "type": "part_of"
+    },
+    {
+      "source": "analog-input-voltage-vs-current",
+      "target": "4-20-ma-scaling",
+      "type": "related_to"
+    },
+    {
+      "source": "analog-input-voltage-vs-current",
+      "target": "adc-in-plc-analog-input",
+      "type": "uses"
+    },
+    {
+      "source": "analog-input-voltage-vs-current",
+      "target": "sigma-delta-adc",
+      "type": "related_to"
+    },
+    {
+      "source": "analog-input",
+      "target": "adc-in-plc-analog-input",
+      "type": "has_part"
+    },
+    {
+      "source": "analog-input",
+      "target": "analog-input-voltage-vs-current",
+      "type": "uses"
+    },
+    {
+      "source": "analog-input",
+      "target": "4-20-ma-scaling",
+      "type": "uses"
+    },
+    {
+      "source": "analog-input",
+      "target": "analog-output",
+      "type": "related_to"
+    },
+    {
+      "source": "analog-output",
+      "target": "dac-in-plc-analog-output",
+      "type": "has_part"
+    },
+    {
+      "source": "analog-output",
+      "target": "analog-input",
+      "type": "related_to"
+    },
+    {
+      "source": "analog-output",
+      "target": "resolution",
+      "type": "uses"
+    },
+    {
+      "source": "analog-output",
+      "target": "4-20-ma-scaling",
+      "type": "uses"
+    },
+    {
+      "source": "axis-state",
+      "target": "axis",
+      "type": "part_of"
+    },
+    {
+      "source": "axis-state",
+      "target": "mc-power",
+      "type": "used_by"
+    },
+    {
+      "source": "axis-state",
+      "target": "mc-home",
+      "type": "used_by"
+    },
+    {
+      "source": "axis-state",
+      "target": "mc-moveabsolute",
+      "type": "used_by"
+    },
+    {
+      "source": "axis-state",
+      "target": "following-error",
+      "type": "related_to"
+    },
+    {
+      "source": "axis",
+      "target": "plcopen-motion-overview",
+      "type": "part_of"
+    },
+    {
+      "source": "axis",
+      "target": "axis-state",
+      "type": "has_part"
+    },
+    {
+      "source": "axis",
+      "target": "software-limit",
+      "type": "has_part"
+    },
+    {
+      "source": "axis",
+      "target": "mc-power",
+      "type": "used_by"
+    },
+    {
+      "source": "axis",
+      "target": "mc-moveabsolute",
+      "type": "used_by"
+    },
+    {
+      "source": "dac-in-plc-analog-output",
+      "target": "analog-output",
+      "type": "part_of"
+    },
+    {
+      "source": "dac-in-plc-analog-output",
+      "target": "adc-in-plc-analog-input",
+      "type": "confused_with"
+    },
+    {
+      "source": "dac-in-plc-analog-output",
+      "target": "resolution",
+      "type": "uses"
+    },
+    {
+      "source": "dac-in-plc-analog-output",
+      "target": "sampling-rate",
+      "type": "uses"
+    },
+    {
+      "source": "digital-input-module",
+      "target": "discrete-signal",
+      "type": "has_part"
+    },
+    {
+      "source": "digital-input-module",
+      "target": "input-filter",
+      "type": "uses"
+    },
+    {
+      "source": "digital-input-module",
+      "target": "sourcing-vs-sinking",
+      "type": "requires"
+    },
+    {
+      "source": "digital-input-module",
+      "target": "pnp-vs-npn",
+      "type": "related_to"
+    },
+    {
+      "source": "digital-input-module",
+      "target": "plc-scan-cycle",
+      "type": "used_by"
+    },
+    {
+      "source": "digital-output-module",
+      "target": "discrete-signal",
+      "type": "has_part"
+    },
+    {
+      "source": "digital-output-module",
+      "target": "output-common",
+      "type": "has_part"
+    },
+    {
+      "source": "digital-output-module",
+      "target": "relay-output",
+      "type": "has_part"
+    },
+    {
+      "source": "digital-output-module",
+      "target": "solid-state-output",
+      "type": "has_part"
+    },
+    {
+      "source": "digital-output-module",
+      "target": "sourcing-vs-sinking",
+      "type": "requires"
+    },
+    {
+      "source": "discrete-signal",
+      "target": "digital-input-module",
+      "type": "used_by"
+    },
+    {
+      "source": "discrete-signal",
+      "target": "digital-output-module",
+      "type": "used_by"
+    },
+    {
+      "source": "discrete-signal",
+      "target": "pnp-vs-npn",
+      "type": "related_to"
+    },
+    {
+      "source": "discrete-signal",
+      "target": "no-vs-nc",
+      "type": "related_to"
+    },
+    {
+      "source": "following-error",
+      "target": "mc-moveabsolute",
+      "type": "failure_mode_of"
+    },
+    {
+      "source": "following-error",
+      "target": "axis",
+      "type": "part_of"
+    },
+    {
+      "source": "following-error",
+      "target": "mc-power",
+      "type": "related_to"
+    },
+    {
+      "source": "following-error",
+      "target": "interlock",
+      "type": "troubleshooted_by"
+    },
+    {
+      "source": "function-block",
+      "target": "plc-scan-cycle",
+      "type": "defined_by"
+    },
+    {
+      "source": "function-block",
+      "target": "state-machine",
+      "type": "used_by"
+    },
+    {
+      "source": "function-block",
+      "target": "alarm-handling",
+      "type": "used_by"
+    },
+    {
+      "source": "function-block",
+      "target": "plcopen-motion-overview",
+      "type": "related_to"
+    },
+    {
+      "source": "input-filter",
+      "target": "digital-input-module",
+      "type": "part_of"
+    },
+    {
+      "source": "input-filter",
+      "target": "sensor-debounce",
+      "type": "used_by"
+    },
+    {
+      "source": "input-filter",
+      "target": "plc-scan-cycle",
+      "type": "related_to"
+    },
+    {
+      "source": "input-filter",
+      "target": "discrete-signal",
+      "type": "related_to"
+    },
+    {
+      "source": "interlock",
+      "target": "alarm-handling",
+      "type": "related_to"
+    },
+    {
+      "source": "interlock",
+      "target": "state-machine",
+      "type": "uses"
+    },
+    {
+      "source": "interlock",
+      "target": "no-vs-nc",
+      "type": "uses"
+    },
+    {
+      "source": "interlock",
+      "target": "discrete-signal",
+      "type": "requires"
+    },
+    {
+      "source": "mc-home",
+      "target": "plcopen-motion-overview",
+      "type": "defined_by"
+    },
+    {
+      "source": "mc-home",
+      "target": "axis",
+      "type": "uses"
+    },
+    {
+      "source": "mc-home",
+      "target": "mc-power",
+      "type": "requires"
+    },
+    {
+      "source": "mc-home",
+      "target": "mc-moveabsolute",
+      "type": "used_by"
+    },
+    {
+      "source": "mc-home",
+      "target": "software-limit",
+      "type": "related_to"
+    },
+    {
+      "source": "mc-moveabsolute",
+      "target": "plcopen-motion-overview",
+      "type": "defined_by"
+    },
+    {
+      "source": "mc-moveabsolute",
+      "target": "axis",
+      "type": "uses"
+    },
+    {
+      "source": "mc-moveabsolute",
+      "target": "mc-power",
+      "type": "requires"
+    },
+    {
+      "source": "mc-moveabsolute",
+      "target": "mc-home",
+      "type": "requires"
+    },
+    {
+      "source": "mc-moveabsolute",
+      "target": "mc-stop",
+      "type": "confused_with"
+    },
+    {
+      "source": "mc-moveabsolute",
+      "target": "following-error",
+      "type": "troubleshooted_by"
+    },
+    {
+      "source": "mc-moveabsolute",
+      "target": "software-limit",
+      "type": "uses"
+    },
+    {
+      "source": "mc-power",
+      "target": "plcopen-motion-overview",
+      "type": "defined_by"
+    },
+    {
+      "source": "mc-power",
+      "target": "axis",
+      "type": "uses"
+    },
+    {
+      "source": "mc-power",
+      "target": "mc-home",
+      "type": "broader_than"
+    },
+    {
+      "source": "mc-power",
+      "target": "mc-moveabsolute",
+      "type": "broader_than"
+    },
+    {
+      "source": "mc-power",
+      "target": "following-error",
+      "type": "troubleshooted_by"
+    },
+    {
+      "source": "mc-stop",
+      "target": "plcopen-motion-overview",
+      "type": "defined_by"
+    },
+    {
+      "source": "mc-stop",
+      "target": "axis",
+      "type": "uses"
+    },
+    {
+      "source": "mc-stop",
+      "target": "mc-moveabsolute",
+      "type": "confused_with"
+    },
+    {
+      "source": "mc-stop",
+      "target": "mc-power",
+      "type": "requires"
+    },
+    {
+      "source": "mc-stop",
+      "target": "software-limit",
+      "type": "related_to"
+    },
+    {
+      "source": "no-vs-nc",
+      "target": "sensor-debounce",
+      "type": "related_to"
+    },
+    {
+      "source": "no-vs-nc",
+      "target": "interlock",
+      "type": "used_by"
+    },
+    {
+      "source": "no-vs-nc",
+      "target": "alarm-handling",
+      "type": "troubleshooted_by"
+    },
+    {
+      "source": "no-vs-nc",
+      "target": "discrete-signal",
+      "type": "example_of"
+    },
+    {
+      "source": "output-common",
+      "target": "digital-output-module",
+      "type": "part_of"
+    },
+    {
+      "source": "output-common",
+      "target": "sourcing-vs-sinking",
+      "type": "related_to"
+    },
+    {
+      "source": "output-common",
+      "target": "relay-output",
+      "type": "related_to"
+    },
+    {
+      "source": "output-common",
+      "target": "solid-state-output",
+      "type": "related_to"
+    },
+    {
+      "source": "plc-scan-cycle",
+      "target": "digital-input-module",
+      "type": "uses"
+    },
+    {
+      "source": "plc-scan-cycle",
+      "target": "function-block",
+      "type": "uses"
+    },
+    {
+      "source": "plc-scan-cycle",
+      "target": "state-machine",
+      "type": "uses"
+    },
+    {
+      "source": "plc-scan-cycle",
+      "target": "sensor-debounce",
+      "type": "related_to"
+    },
+    {
+      "source": "plcopen-motion-overview",
+      "target": "axis",
+      "type": "has_part"
+    },
+    {
+      "source": "plcopen-motion-overview",
+      "target": "mc-power",
+      "type": "broader_than"
+    },
+    {
+      "source": "plcopen-motion-overview",
+      "target": "mc-home",
+      "type": "broader_than"
+    },
+    {
+      "source": "plcopen-motion-overview",
+      "target": "mc-moveabsolute",
+      "type": "broader_than"
+    },
+    {
+      "source": "plcopen-motion-overview",
+      "target": "mc-stop",
+      "type": "broader_than"
+    },
+    {
+      "source": "pnp-vs-npn",
+      "target": "sourcing-vs-sinking",
+      "type": "confused_with"
+    },
+    {
+      "source": "pnp-vs-npn",
+      "target": "digital-input-module",
+      "type": "used_by"
+    },
+    {
+      "source": "pnp-vs-npn",
+      "target": "2-wire-vs-3-wire-sensor",
+      "type": "related_to"
+    },
+    {
+      "source": "pnp-vs-npn",
+      "target": "discrete-signal",
+      "type": "example_of"
+    },
+    {
+      "source": "pull-up-pull-down",
+      "target": "digital-input-module",
+      "type": "related_to"
+    },
+    {
+      "source": "pull-up-pull-down",
+      "target": "discrete-signal",
+      "type": "related_to"
+    },
+    {
+      "source": "pull-up-pull-down",
+      "target": "sourcing-vs-sinking",
+      "type": "confused_with"
+    },
+    {
+      "source": "relay-output",
+      "target": "digital-output-module",
+      "type": "part_of"
+    },
+    {
+      "source": "relay-output",
+      "target": "solid-state-output",
+      "type": "confused_with"
+    },
+    {
+      "source": "relay-output",
+      "target": "output-common",
+      "type": "uses"
+    },
+    {
+      "source": "relay-output",
+      "target": "no-vs-nc",
+      "type": "related_to"
+    },
+    {
+      "source": "resolution",
+      "target": "adc-in-plc-analog-input",
+      "type": "used_by"
+    },
+    {
+      "source": "resolution",
+      "target": "dac-in-plc-analog-output",
+      "type": "used_by"
+    },
+    {
+      "source": "resolution",
+      "target": "sampling-rate",
+      "type": "related_to"
+    },
+    {
+      "source": "resolution",
+      "target": "4-20-ma-scaling",
+      "type": "related_to"
+    },
+    {
+      "source": "sampling-rate",
+      "target": "adc-in-plc-analog-input",
+      "type": "used_by"
+    },
+    {
+      "source": "sampling-rate",
+      "target": "dac-in-plc-analog-output",
+      "type": "used_by"
+    },
+    {
+      "source": "sampling-rate",
+      "target": "resolution",
+      "type": "related_to"
+    },
+    {
+      "source": "sampling-rate",
+      "target": "sigma-delta-adc",
+      "type": "related_to"
+    },
+    {
+      "source": "sar-adc",
+      "target": "adc-in-plc-analog-input",
+      "type": "narrower_than"
+    },
+    {
+      "source": "sar-adc",
+      "target": "sigma-delta-adc",
+      "type": "confused_with"
+    },
+    {
+      "source": "sar-adc",
+      "target": "resolution",
+      "type": "uses"
+    },
+    {
+      "source": "sar-adc",
+      "target": "sampling-rate",
+      "type": "uses"
+    },
+    {
+      "source": "sensor-debounce",
+      "target": "digital-input-module",
+      "type": "related_to"
+    },
+    {
+      "source": "sensor-debounce",
+      "target": "input-filter",
+      "type": "uses"
+    },
+    {
+      "source": "sensor-debounce",
+      "target": "no-vs-nc",
+      "type": "related_to"
+    },
+    {
+      "source": "sensor-debounce",
+      "target": "plc-scan-cycle",
+      "type": "part_of"
+    },
+    {
+      "source": "sigma-delta-adc",
+      "target": "adc-in-plc-analog-input",
+      "type": "narrower_than"
+    },
+    {
+      "source": "sigma-delta-adc",
+      "target": "resolution",
+      "type": "uses"
+    },
+    {
+      "source": "sigma-delta-adc",
+      "target": "sampling-rate",
+      "type": "uses"
+    },
+    {
+      "source": "sigma-delta-adc",
+      "target": "sar-adc",
+      "type": "confused_with"
+    },
+    {
+      "source": "sigma-delta-adc",
+      "target": "analog-input-voltage-vs-current",
+      "type": "related_to"
+    },
+    {
+      "source": "software-limit",
+      "target": "axis",
+      "type": "part_of"
+    },
+    {
+      "source": "software-limit",
+      "target": "mc-moveabsolute",
+      "type": "used_by"
+    },
+    {
+      "source": "software-limit",
+      "target": "mc-home",
+      "type": "related_to"
+    },
+    {
+      "source": "software-limit",
+      "target": "mc-stop",
+      "type": "related_to"
+    },
+    {
+      "source": "software-limit",
+      "target": "following-error",
+      "type": "troubleshooted_by"
+    },
+    {
+      "source": "solid-state-output",
+      "target": "digital-output-module",
+      "type": "part_of"
+    },
+    {
+      "source": "solid-state-output",
+      "target": "relay-output",
+      "type": "confused_with"
+    },
+    {
+      "source": "solid-state-output",
+      "target": "output-common",
+      "type": "uses"
+    },
+    {
+      "source": "solid-state-output",
+      "target": "sourcing-vs-sinking",
+      "type": "related_to"
+    },
+    {
+      "source": "sourcing-vs-sinking",
+      "target": "pnp-vs-npn",
+      "type": "confused_with"
+    },
+    {
+      "source": "sourcing-vs-sinking",
+      "target": "digital-input-module",
+      "type": "defined_by"
+    },
+    {
+      "source": "sourcing-vs-sinking",
+      "target": "digital-output-module",
+      "type": "defined_by"
+    },
+    {
+      "source": "sourcing-vs-sinking",
+      "target": "no-vs-nc",
+      "type": "related_to"
+    },
+    {
+      "source": "state-machine",
+      "target": "function-block",
+      "type": "uses"
+    },
+    {
+      "source": "state-machine",
+      "target": "interlock",
+      "type": "used_by"
+    },
+    {
+      "source": "state-machine",
+      "target": "alarm-handling",
+      "type": "used_by"
+    },
+    {
+      "source": "state-machine",
+      "target": "plc-scan-cycle",
+      "type": "related_to"
+    }
+  ]
+}

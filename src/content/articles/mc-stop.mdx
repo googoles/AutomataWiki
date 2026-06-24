@@ -1,0 +1,25 @@
+---
+id: mc-stop
+title: "MC_Stop"
+aliases: ["PLCopen stop", "controlled stop", "motion stop"]
+category: motion-control
+concept_type: function_block
+difficulty: intermediate
+tags: [motion, PLCopen, MC_Stop, stop]
+summary: "MC_Stop decelerates an axis to standstill and usually keeps the axis in a stopping state until the command is released."
+relations: ["defined_by|plcopen-motion-overview", "uses|axis", "confused_with|mc-moveabsolute", "requires|mc-power", "related_to|software-limit"]
+sources: ["PLCopen Motion Control Part 1|MC_Stop function block semantics", "Beckhoff TwinCAT motion documentation|Stop behavior", "CODESYS SoftMotion documentation|MC_Stop status outputs"]
+---
+
+## Core idea
+
+`MC_Stop` commands a controlled stop according to configured or supplied deceleration parameters. It is not the same as disabling drive power.
+
+## Practical warning
+
+Some implementations hold the axis in a stopping state while `Execute` remains true. Release behavior matters when restarting a sequence.
+
+## Troubleshooting
+
+If later moves are rejected, check whether the stop command is still active or the axis remains in a stopping state.
+

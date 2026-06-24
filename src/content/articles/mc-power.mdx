@@ -1,0 +1,28 @@
+---
+id: mc-power
+title: "MC_Power"
+aliases: ["axis power", "servo enable", "PLCopen power"]
+category: motion-control
+concept_type: function_block
+difficulty: foundation
+tags: [motion, PLCopen, MC_Power, servo-enable]
+summary: "MC_Power enables or disables an axis and reports whether the drive is ready to accept motion commands."
+relations: ["defined_by|plcopen-motion-overview", "uses|axis", "broader_than|mc-home", "broader_than|mc-moveabsolute", "troubleshooted_by|following-error"]
+sources: ["PLCopen Motion Control Part 1|MC_Power function block semantics", "Beckhoff TwinCAT motion documentation|Axis enable behavior", "CODESYS SoftMotion documentation|MC_Power status outputs"]
+---
+
+## Core idea
+
+`MC_Power` requests that an axis be powered and ready. It does not by itself command movement.
+
+## Inputs and outputs
+
+The key input is usually `Enable`. Outputs commonly include `Status`, `Busy`, `Error`, and `ErrorID`. Exact names vary by platform.
+
+## Preconditions
+
+The drive may also require safety torque off to be healthy, hardware enable present, no active drive fault, valid communication, and a configured axis.
+
+## Troubleshooting
+
+If `MC_Power` never reaches status, inspect the drive ready signal, safety chain, fieldbus state, and axis error before debugging move logic.
